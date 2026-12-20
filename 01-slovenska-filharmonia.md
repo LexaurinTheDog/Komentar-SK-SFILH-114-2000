@@ -74,7 +74,7 @@ Ustanovenie § 3 otvára úsek zákona nazvaný „Postavenie a organizácia Slo
 
 **Odsek 3** upravuje majetkový režim: Slovenská filharmónia nie je vlastníkom majetku, ktorý užíva, ale *spravuje* majetok vo vlastníctve Slovenskej republiky podľa osobitných predpisov. Poznámka [3] odkazuje na zákon Národnej rady Slovenskej republiky č. 278/1993 Z. z. o správe majetku štátu v znení neskorších predpisov. Z toho vyplýva, že pri nakladaní so spravovaným majetkom (napríklad s budovou, hudobnými nástrojmi či archívom) je inštitúcia viazaná pravidlami o správe majetku štátu a nemôže s ním voľne disponovať ako vlastník.
 
-Poznámky pod čiarou majú informatívny charakter a odrážajú stav ku dňu, ku ktorému je komentované znenie účinné; pri aplikácii je vhodné overiť aktuálny stav odkazovaných predpisov. Vzťah k ďalšej všeobecnej úprave činnosti divadiel a hudobných inštitúcií rieši § 4a.
+Poznámky pod čiarou majú informatívny charakter a odkazujú na predpisy v podobe, v akej ich uvádza zdroj; pri aplikácii je potrebné overiť, či sú odkazované predpisy naďalej účinné a v akom znení. Vzťah k ďalšej všeobecnej úprave činnosti divadiel a hudobných inštitúcií rieši § 4a.
 
 ### § 4
 
