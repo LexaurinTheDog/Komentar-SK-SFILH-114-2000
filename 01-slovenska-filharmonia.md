@@ -76,6 +76,11 @@ Ustanovenie § 3 otvára úsek zákona nazvaný „Postavenie a organizácia Slo
 
 Poznámky pod čiarou majú informatívny charakter a odkazujú na predpisy v podobe, v akej ich uvádza zdroj; pri aplikácii je potrebné overiť, či sú odkazované predpisy naďalej účinné a v akom znení. Vzťah k ďalšej všeobecnej úprave činnosti divadiel a hudobných inštitúcií rieši § 4a.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/161/2017](https://www.nsud.sk/data/att/4f3/643372.8f0108.pdf) — 27. 11. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-161-2017.md)
+  > „Dovolací súd dodáva, že Slovenská filharmónia je správcom majetku štátu v zmysle cit. zákona v spojení s ustanovením § 3 zákona č. 114/2000 Z. z. o Slovenskej filharmónii, nakoľko Slovenská filharmónia ako príspevková organizácia je právnickou osobou štátu zapojenou do štátneho rozpočtu príspevkom a odvodom (§ 3 ods. 1 zákona č. 114/2000 Z. z.). Podľa § 3 ods. 3 cit. zákona Slovenská filharmónia spravuje majetok vo vlastníctve Slovenskej republiky podľa osobitných predpisov (pozn. dovolacieho súdu: týmto osobitným predpisom je zákon o správe majetku štátu).“
+
 ### § 4
 
 **Znenie predpisu:**

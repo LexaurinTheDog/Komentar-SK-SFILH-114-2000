@@ -35,7 +35,7 @@ Spolu 9 jednotiek v 1 kapitole. Ku každému paragrafu je pripojené jeho doslov
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text sa ručne neupravuje. Výklad sa opiera o text zákona a o predpisy, na ktoré zákon odkazuje, bez použitia komerčných právnych databáz. Príklady v komentári sú fiktívne a slúžia len na ilustráciu. **Judikatúra nie je súčasťou tejto verzie.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text sa ručne neupravuje. Výklad sa opiera o text zákona a o predpisy, na ktoré zákon odkazuje, bez použitia komerčných právnych databáz. Príklady v komentári sú fiktívne a slúžia len na ilustráciu. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia a výhrada
 
